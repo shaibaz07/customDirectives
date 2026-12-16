@@ -1,0 +1,23 @@
+.tooltip-example-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+  cursor: help;
+}
+
+.tooltip-example-icon:focus {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+
+hr{
+  color: red;
+  border: 2px solid;
+}

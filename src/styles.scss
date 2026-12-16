@@ -1,1 +1,25 @@
 /* You can add global styles to this file, and also import other style files */
+.app-tooltip {
+  position: absolute;
+  z-index: 10000;
+  max-width: 16rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  background: #222;
+  color: #fff;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  animation: app-tooltip-fade-in 140ms ease-out both;
+}
+
+@keyframes app-tooltip-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
